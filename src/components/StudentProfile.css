@@ -1,0 +1,66 @@
+.student-profile {
+  border-left: 4px solid #569cd6;
+}
+
+.card {
+  background: #252526;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid #3e3e42;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #3e3e42;
+}
+
+.icon {
+  font-size: 2rem;
+}
+
+.card-header h2 {
+  color: #569cd6;
+  font-size: 1.5rem;
+}
+
+.card-body {
+  margin-bottom: 15px;
+}
+
+.info-row {
+  margin-bottom: 10px;
+  font-family: 'Courier New', monospace;
+}
+
+.label {
+  color: #9cdcfe;
+  margin-right: 8px;
+}
+
+.value {
+  color: #ce9178;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #858585;
+  font-size: 0.9rem;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #858585;
+}
+
+.status-dot.active {
+  background: #4ec9b0;
+  box-shadow: 0 0 8px #4ec9b0;
+}
